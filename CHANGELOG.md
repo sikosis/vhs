@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.52
+
+- Added `make hpkg` as the standard shortcut for building and testing a native
+  Haiku package candidate.
+
 ## v0.51
 
 - Made Haiku Terminal's yellow title tab the default window bar in rendered

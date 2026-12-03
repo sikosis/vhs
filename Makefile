@@ -24,7 +24,7 @@ DATADIR ?= $(PREFIX)/share
 MANDIR ?= $(DATADIR)/man
 DOCDIR ?= $(DATADIR)/doc/vhs
 
-.PHONY: all clean install test
+.PHONY: all clean hpkg install test
 
 all: $(TARGET)
 
@@ -46,6 +46,9 @@ test: $(TARGET) $(TEST_TARGETS)
 	./tests/tape_test
 	./tests/terminal_screen_test
 	sh ./tests/test_cli.sh ./$(TARGET)
+
+hpkg:
+	sh packaging/build-hpkg.sh
 
 install: $(TARGET)
 	mkdir -p $(DESTDIR)$(BINDIR) $(DESTDIR)$(MANDIR)/man1 $(DESTDIR)$(DOCDIR)

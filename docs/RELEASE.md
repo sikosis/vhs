@@ -1,6 +1,6 @@
 # Release checklist
 
-VHS v0.51 is ready for Haiku acceptance. Publishing remains a separate approval
+VHS v0.52 is ready for Haiku acceptance. Publishing remains a separate approval
 after every item below succeeds on Haiku x86_64.
 
 ## Candidate validation
@@ -10,9 +10,8 @@ scripts/release-check.sh
 ```
 
 The release check builds, tests, stages both Make and CMake installations when
-CMake is available, and creates the HPKG on Haiku. Use
-`sh packaging/build-hpkg.sh` separately only when rebuilding the package
-itself.
+CMake is available, and creates the HPKG on Haiku. Use `make hpkg` separately
+only when rebuilding the package itself.
 
 Install the generated package on a clean Haiku system and verify:
 
@@ -33,14 +32,14 @@ After clean-install approval:
 
 1. Initialise or attach the intended Git repository and review every tracked
    file; generated videos, frames, binaries and credentials must be absent.
-2. Commit the tested v0.51 source.
+2. Commit the tested v0.52 source.
 3. Create the GitHub repository at the approved owner/name and push `main`.
-4. Create and push immutable tag `v0.51`.
+4. Create and push immutable tag `v0.52`.
 5. Finalise the HaikuPorts recipe checksum from that tag archive.
-6. Create a GitHub release titled `VHS for Haiku v0.51` using `CHANGELOG.md`.
+6. Create a GitHub release titled `VHS for Haiku v0.52` using `CHANGELOG.md`.
 7. Attach the x86_64 HPKG and its SHA-256 checksum.
 8. Verify the release by downloading the published HPKG and repeating the
    clean-install smoke test.
 
-Never move or replace `v0.51`. Any correction after publication uses a new
+Never move or replace `v0.52`. Any correction after publication uses a new
 version.

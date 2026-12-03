@@ -8,9 +8,9 @@ frames, and plain-text test output without requiring a browser or `ttyd`.
 The project keeps the familiar `vhs` command and tape vocabulary so existing
 tapes can be reused wherever Haiku can run the commands they contain.
 
-## Current status: v0.51
+## Current status: v0.52
 
-The v0.51 update is ready for Haiku testing:
+The v0.52 update is ready for Haiku testing:
 
 - dependency-free C++17 Make and CMake builds;
 - `vhs new [file]` starter-tape generation;
@@ -127,8 +127,7 @@ scripts/release-check.sh
 ```
 
 This runs the complete validation and writes the HPKG to `dist/`. To rebuild
-only the package after a successful validation, run
-`sh packaging/build-hpkg.sh`.
+only the package after a successful validation, run `make hpkg`.
 Follow [docs/RELEASE.md](docs/RELEASE.md) for the clean-install test and final
 GitHub approval boundary. The HaikuPorts recipe remains a checksum-protected
 template until the immutable release tag exists.
